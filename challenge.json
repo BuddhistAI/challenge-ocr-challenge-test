@@ -1,25 +1,30 @@
 {
   "schema_version": 1,
-  "id": "example",
-  "title": "Example challenge",
-  "description": "Placeholder. The sync worker overwrites this file when it creates a challenge repo from the template.",
-  "category": "OCR",
+  "id": "f91d7a1b-04b4-4ec3-a8ca-209323f3641e",
+  "title": "ocr challenge test",
+  "description": "sda",
+  "category": "ocr challenge",
   "scorer": {
     "name": "cer",
-    "label": "Character Error Rate",
+    "label": "Character Error Rate (CER)",
     "direction": "lower_is_better",
-    "params": { "language": "bo" },
-    "package_version": "0.0.0"
+    "params": {
+      "language": "bo"
+    },
+    "package_version": "0.3.2"
   },
   "data": {
     "id_field": "id",
     "inputs": "data/inputs.jsonl",
     "inputs_url": null,
-    "media_url": null,
+    "media_url": "https://pecha-tool-evaluation.s3.us-east-1.amazonaws.com/evalai/public/challenges/f91d7a1b-04b4-4ec3-a8ca-209323f3641e/d6fb7f85624d40a1ad1ad8aa8e4db51c/media.zip",
     "sample_submission": "data/sample_submission.jsonl"
   },
   "submission_format": {
     "file_type": "jsonl",
-    "fields": ["id", "prediction"]
+    "fields": [
+      "id",
+      "prediction"
+    ]
   }
 }
