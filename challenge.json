@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "example",
+  "title": "Example challenge",
+  "description": "Placeholder. The sync worker overwrites this file when it creates a challenge repo from the template.",
+  "category": "OCR",
+  "scorer": {
+    "name": "cer",
+    "label": "Character Error Rate",
+    "direction": "lower_is_better",
+    "params": { "language": "bo" },
+    "package_version": "0.0.0"
+  },
+  "data": {
+    "id_field": "id",
+    "inputs": "data/inputs.jsonl",
+    "inputs_url": null,
+    "media_url": null,
+    "sample_submission": "data/sample_submission.jsonl"
+  },
+  "submission_format": {
+    "file_type": "jsonl",
+    "fields": ["id", "prediction"]
+  }
+}
